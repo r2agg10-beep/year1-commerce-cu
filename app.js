@@ -7,24 +7,42 @@
     cache: "y1_cu_cached_tree",
   };
 
-  const YELLOW_FOLDER_SVG = `
-    <svg viewBox="0 0 120 96" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <defs>
-        <linearGradient id="wfBackY1" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#F7C948"/>
-          <stop offset="100%" stop-color="#E6A100"/>
-        </linearGradient>
-        <linearGradient id="wfFrontY1" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#FFE484"/>
-          <stop offset="55%" stop-color="#FFD052"/>
-          <stop offset="100%" stop-color="#F5B71A"/>
-        </linearGradient>
-      </defs>
-      <path d="M8 14C8 9.58 11.58 6 16 6H42.5C45.3 6 47.9 7.4 49.4 9.7L53.2 15.5C54.1 16.9 55.6 17.7 57.3 17.7H104C108.42 17.7 112 21.28 112 25.7V34H8V14Z" fill="url(#wfBackY1)"/>
-      <rect x="15" y="21" width="90" height="16" rx="4" fill="#FFFDF5" opacity="0.9"/>
-      <path d="M6 34C6 29.58 9.58 26 14 26H106C110.42 26 114 29.58 114 34V78C114 84.63 108.63 90 102 90H18C11.37 90 6 84.63 6 78V34Z" fill="url(#wfFrontY1)"/>
-      <path d="M14 27H106C110.1 27 113.4 30.1 113.9 34.1C113.5 30.8 110.7 28.4 107.2 28.4H12.8C9.3 28.4 6.5 30.8 6.1 34.1C6.6 30.1 9.9 27 14 27Z" fill="#FFF6C9" opacity="0.92"/>
-    </svg>`;
+  const FOLDER_THEMES = [
+    { accent: "#2563eb", dark: "#1d4ed8" }, // Cobalt
+    { accent: "#0d9488", dark: "#0f766e" }, // Teal
+    { accent: "#7c3aed", dark: "#6d28d9" }, // Violet
+    { accent: "#d97706", dark: "#b45309" }, // Amber
+    { accent: "#e11d48", dark: "#be123c" }, // Rose
+    { accent: "#0284c7", dark: "#0369a1" }, // Sky
+    { accent: "#059669", dark: "#047857" }, // Emerald
+    { accent: "#4f46e5", dark: "#4338ca" }, // Indigo
+  ];
+
+  function getFolderGlyphSvg(name) {
+    const n = String(name || "");
+    if (/محاسب/.test(n)) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/></svg>`;
+    if (/امتحان|ميد|فاينال|اسئل|أسئل/.test(n)) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>`;
+    if (/محاضر|أسبوع|اسبوع/.test(n)) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>`;
+    if (/إدار|ادار|سلوك/.test(n)) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>`;
+    if (/اقتصاد/.test(n)) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>`;
+    if (/سيكولوج|ابداع|إبداع/.test(n)) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z"/><line x1="9" y1="21" x2="15" y2="21"/></svg>`;
+    if (/انجليز|إنجليز/.test(n)) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`;
+    if (/رياض/.test(n)) return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>`;
+    return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>`;
+  }
+
+  function getFolderTheme(name, idx) {
+    const n = String(name || "");
+    if (/دفعة|الترم/.test(n)) return FOLDER_THEMES[0];
+    if (/المواد الإضافية/.test(n)) return FOLDER_THEMES[1];
+    if (/إدارة|ادارة/.test(n)) return FOLDER_THEMES[3];
+    if (/اقتصاد/.test(n)) return FOLDER_THEMES[6];
+    if (/سيكولوج/.test(n)) return FOLDER_THEMES[2];
+    if (/سلوك/.test(n)) return FOLDER_THEMES[4];
+    if (/محاسب/.test(n)) return FOLDER_THEMES[0];
+    if (/امتحان/.test(n)) return FOLDER_THEMES[7];
+    return FOLDER_THEMES[idx % FOLDER_THEMES.length];
+  }
 
   const state = {
     tree: { site: {}, folders: [], files: [] },
@@ -320,16 +338,29 @@
       el.foldersGrid.innerHTML = subFolders
         .map((sf, idx) => {
           const st = computeFolderStats(sf);
-          const delay = Math.min(idx * 30, 220);
+          const theme = getFolderTheme(sf.name, idx);
+          const glyph = getFolderGlyphSvg(sf.name);
+          const delay = Math.min(idx * 25, 180);
           return `
-            <button type="button" class="win-folder-tile" data-open-idx="${idx}" style="animation-delay:${delay}ms">
-              <div class="win-folder-visual">
-                ${YELLOW_FOLDER_SVG}
-                <span class="folder-count-pill" title="إجمالي الملفات">${st.files}</span>
+            <button type="button" class="win-folder-tile" data-open-idx="${idx}" style="--fc-accent:${theme.accent};--fc-dark:${theme.dark};animation-delay:${delay}ms">
+              <div class="folder-stage-top">
+                <div class="cfolder" aria-hidden="true">
+                  <div class="cfolder-back"></div>
+                  <div class="cfolder-sheet s1"></div>
+                  <div class="cfolder-sheet s2"></div>
+                  <div class="cfolder-front">${glyph}</div>
+                </div>
+                <span class="folder-count-pill" title="إجمالي الملفات">${formatCountFiles(st.files)}</span>
               </div>
-              <h3 class="win-folder-name">${escapeHtml(sf.name)}</h3>
-              <div class="win-folder-sub">${st.folders > 0 ? `${formatCountFolders(st.folders)} • ` : ""}${formatCountFiles(st.files)}</div>
-              <div class="win-folder-sub bidi-ltr" dir="ltr">${escapeHtml(formatSizeKB(st.sizeKB))}</div>
+              <div class="folder-card-content">
+                <h3 class="win-folder-name">${escapeHtml(sf.name)}</h3>
+                <div class="folder-meta-row">
+                  <span>${st.folders > 0 ? formatCountFolders(st.folders) : "ملفات مباشرة"} • <span class="folder-size-chip bidi-ltr" dir="ltr">${escapeHtml(formatSizeKB(st.sizeKB))}</span></span>
+                  <span class="folder-go-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                  </span>
+                </div>
+              </div>
             </button>`;
         })
         .join("");
