@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تجارة القاهرة — سنة أولى</title>
+  <meta name="description" content="كل كتب ومحاضرات وامتحانات سنة أولى كلية تجارة جامعة القاهرة منظمة في مجلدات سهلة للعرض والتحميل بدوسة واحدة." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- Clean Student Header (no admin/sync buttons) -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="#" class="brand" id="homeLogoBtn" aria-label="العودة للرئيسية">
+          <div class="brand-badge" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+            </svg>
+          </div>
+          <div class="brand-copy">
+            <span class="brand-title" id="siteTitle">تجارة القاهرة — سنة أولى</span>
+            <span class="brand-term" id="siteTerm">دفعة 2027 • Master Mind Team</span>
+          </div>
+        </a>
+
+        <button type="button" class="theme-btn" id="themeToggleBtn" aria-label="تبديل المظهر" title="الوضع الليلي / النهاري">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero-band">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>مكتبة سنة أولى، <span>كل حاجة جوا مجلداتها</span></h1>
+          <p id="siteSubtitle">دوس على المجلد هتلاقي المحاضرات والكتب والامتحانات السابقة جاهزة للعرض والتحميل بدوسة واحدة.</p>
+        </div>
+
+        <div class="hero-metrics" aria-label="ملخص المكتبة">
+          <div class="metric-card">
+            <strong id="statFiles">0</strong>
+            <span>ملف</span>
+          </div>
+          <div class="metric-card">
+            <strong id="statFolders">0</strong>
+            <span>مجلد</span>
+          </div>
+          <div class="metric-card">
+            <strong id="statSize" class="bidi-ltr" dir="ltr">0 MB</strong>
+            <span>إجمالي</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container search-wrap">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input type="search" id="searchInput" placeholder="دوّر في كل الـ 200+ ملف باسم المادة، الدكتور، الأسبوع، أو السنة..." autocomplete="off" />
+          <button type="button" class="clear-btn" id="clearSearchBtn" aria-label="مسح البحث" hidden>×</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explorer Main Area -->
+    <main class="container main-area">
+      <!-- Breadcrumb bar -->
+      <nav class="crumb-bar" id="crumbBar" aria-label="مسار المجلدات" hidden>
+        <button type="button" class="back-btn" id="backBtn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+          <span>رجوع</span>
+        </button>
+        <div class="crumb-trail" id="crumbTrail"></div>
+      </nav>
+
+      <!-- Subfolders section -->
+      <section class="explorer-section" id="foldersSection" hidden>
+        <div class="section-head">
+          <h2 id="foldersHeading">المجلدات الرئيسية</h2>
+          <span class="section-meta" id="foldersMeta"></span>
+        </div>
+        <div class="win-folders-grid" id="foldersGrid"></div>
+      </section>
+
+      <!-- Files section -->
+      <section class="explorer-section" id="filesSection" hidden>
+        <div class="section-head">
+          <h2 id="filesHeading">الملفات</h2>
+          <div class="files-tools">
+            <span class="section-meta" id="filesMeta"></span>
+            <select id="sortSelect" class="sort-select" aria-label="ترتيب الملفات">
+              <option value="name">حسب الاسم</option>
+              <option value="newest">الأحدث</option>
+              <option value="size_desc">الأكبر حجمًا</option>
+              <option value="size_asc">الأصغر حجمًا</option>
+            </select>
+          </div>
+        </div>
+        <div class="files-grid" id="filesGrid"></div>
+      </section>
+
+      <!-- Empty State -->
+      <div class="empty-box" id="emptyState" hidden>
+        <h3>مفيش نتائج مطابقة</h3>
+        <p>جرّب تبحث بكلمة تانية أو ترجع للمجلد الرئيسي.</p>
+        <button type="button" class="btn btn-secondary" id="resetBtn">الرجوع للرئيسية</button>
+      </div>
+    </main>
+
+    <!-- Clean Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>كلية تجارة — جامعة القاهرة • سنة أولى</span>
+        <span>معاينة وتحميل مباشر بدوسة واحدة</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Preview Modal -->
+  <div class="modal-backdrop" id="previewModal" hidden aria-modal="true" role="dialog" aria-labelledby="previewTitle">
+    <div class="preview-dialog">
+      <div class="preview-head">
+        <div class="preview-head-info">
+          <span class="preview-path" id="previewPath"></span>
+          <h2 id="previewTitle">معاينة الملف</h2>
+          <span class="preview-meta" id="previewMeta"></span>
+        </div>
+        <div class="preview-actions">
+          <a id="previewDownloadBtn" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <span>تحميل</span>
+          </a>
+          <a id="previewOpenBtn" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            <span>فتح</span>
+          </a>
+          <button type="button" class="close-btn" id="closePreviewBtn" aria-label="إغلاق">×</button>
+        </div>
+      </div>
+
+      <div class="preview-body">
+        <div class="loader-overlay" id="previewLoader">
+          <div class="spinner"></div>
+          <span>جاري تحميل المعاينة...</span>
+        </div>
+        <iframe id="previewFrame" title="معاينة الملف" allow="autoplay; fullscreen"></iframe>
+      </div>
+
+      <div class="preview-foot">
+        <button type="button" class="btn btn-ghost btn-sm" id="prevBtn">→ السابق</button>
+        <span class="preview-hint">تقدر تتنقل بالأسهم أو تضغط Esc للإغلاق</span>
+        <button type="button" class="btn btn-ghost btn-sm" id="nextBtn">التالي ←</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

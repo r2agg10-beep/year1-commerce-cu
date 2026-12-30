@@ -1,0 +1,2481 @@
+{
+  "site": {
+    "title": "تجارة القاهرة — سنة أولى",
+    "subtitle": "كل المحاضرات والكتب والامتحانات السابقة في مجلدات منظمة وسهلة",
+    "term": "دفعة 2027 • Master Mind Team",
+    "appsScriptUrl": ""
+  },
+  "rootFolderId": "1fE6S_-LC5RnOyoBGisBywSHKNCxA3Y0_",
+  "lastSynced": "2026-12-30T19:53:00Z",
+  "folders": [
+    {
+      "id": "1V6RGF3EFV0El_Nf_-W2Lexy4lEMrxf-h",
+      "name": "دفعة 2027 — الترم الأول",
+      "folders": [
+        {
+          "id": "1XHq494fPel37zQgSWeFVSNPsfcibvfni",
+          "name": "مقدمة في الإدارة",
+          "folders": [
+            {
+              "id": "1cYPZUyXMDnIcGOiwo-FzcCxqVSxTqQaE",
+              "name": "محاضرات",
+              "folders": [
+                {
+                  "id": "1nnOZHlCe-RQxXNwf7iEho9DG1_aAxqup",
+                  "name": "المحاضرة الأولى",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "18Px4_KPyZKH1licvR1kkyx3ZJHk_h7uo",
+                      "name": "ورق المحاضرة الاولى مقدمة ف الاداره _ د. هشام البحيري.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 5222,
+                      "modified": "2026-11-25"
+                    },
+                    {
+                      "id": "1jmg8KerDbrKIWS3U7H7cE9tjN210fcsf",
+                      "name": "صورة ملخصة الفصل الاول.png",
+                      "ext": "png",
+                      "mime": "image/png",
+                      "sizeKB": 5632,
+                      "modified": "2026-10-05"
+                    },
+                    {
+                      "id": "1tWCZcroUOB88aWPiQRq7aig7t5gnB1ur",
+                      "name": "بريزنتيشن الفصل الاول.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 17715,
+                      "modified": "2026-10-05"
+                    },
+                    {
+                      "id": "1VB37oH3hT2yWZFeUOaFGfjTwd8mFsvqa",
+                      "name": "المحاضرة الاولى مقدمة ف الاداره _ د.محمد ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2458,
+                      "modified": "2026-10-05"
+                    },
+                    {
+                      "id": "1NRC5JzFmosbbp3CKFQ55Tv4V-S07-4W8",
+                      "name": "المحاضرة الأولي ادارة د. ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 547,
+                      "modified": "2026-11-25"
+                    },
+                    {
+                      "id": "10k-OTNB7BulFUUn6o10IC5X8qm9ebNCm",
+                      "name": "المحاضرة 1 إدارة هشام البحيري.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 989,
+                      "modified": "2026-11-25"
+                    },
+                    {
+                      "id": "1FvZ_HE7gW4OUWoMEVTpNxIfAv1mifcCk",
+                      "name": "المحاضرة 1 إدارة ايمن عشوش خط تاني.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1536,
+                      "modified": "2026-11-25"
+                    },
+                    {
+                      "id": "10h8eA2Fk2PXzVtzaj1472slvVWGcv-sB",
+                      "name": "السكشن الاول إدارة محمود عبدالقوي.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1126,
+                      "modified": "2026-11-25"
+                    },
+                    {
+                      "id": "130575J1cldstHR9Kd-xOhqV2dxdcGGJ9",
+                      "name": "الجزء الثاني من المحاضره الأولى مقدمه في الإداره د أيمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 280,
+                      "modified": "2026-11-17"
+                    },
+                    {
+                      "id": "1q5TZAySk3qT2QrW6azjgkISX5MAzrrMo",
+                      "name": "الجزء الأول من المحاضره الأولى مقدمه في الإداره د أيمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 245,
+                      "modified": "2026-11-17"
+                    }
+                  ]
+                },
+                {
+                  "id": "1BpeJn_e4pnQMENpLkCqvvv0thoPAU8YY",
+                  "name": "الأسبوع الثاني",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "102tnmi6EaE_xAYSUHgF3iN6-kcL-NE8T",
+                      "name": "المحاضرة 2 إدارة د.دعاء رستم.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 3584,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1QYR5eUHj16uwc7S4s7GWBYhMWcR6RjBh",
+                  "name": "الأسبوع الثالث",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1E2zfZtE4OjBtuRvEUO3AWLYX-9A3x27W",
+                      "name": "المحاضرة 3 إدارة د.دعاء رستم.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2560,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1HQ-z8F89v99DWIHkQH62L8VI7tezg18u",
+                  "name": "الأسبوع الرابع",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1zSVJIO9RRhc1mqexl8K4NcFuUr0J36Yo",
+                      "name": "المحاضرة 4 إدارة د.ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2150,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1l0XcEuTxzHmtSUxTjQSosdeC5iOusV1X",
+                  "name": "الأسبوع الخامس",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1hXrwQ1CqJmp2pHauF5Sjm6eDWRUtt4rF",
+                      "name": "المحاضرة 5 إدارة د.ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1946,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1Bx4lFf2833KimOP12pBLyoUZn91xm9eL",
+                  "name": "الأسبوع السادس",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1xB_5wx2_cQ0m7WOzg38BkD19Xs1nDYqZ",
+                      "name": "المحاضرة 6 إدارة د.ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2458,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1ifd-oKkBgGFRKE3fo1ccJxsKl-CDLr2N",
+                  "name": "الأسبوع السابع",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1DUkQZv3a9rFTGUvDLnNy0VPoYkDW5UkM",
+                      "name": "المحاضرة 7 إدارة د.ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2355,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1FHffsX2QOhyA4QGsvt_3Im95WFoa8-Sf",
+                  "name": "الأسبوع الثامن",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1d_aDNQw38IgWlsWzSEPICcUC_p4DG401",
+                      "name": "المحاضرة 8 إدارة د.دعاء رستم.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 3379,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1d5BmoVFZYiajXb3OA0mRFuCEObXSoXhH",
+                      "name": "المحاضرة 8 ادارة د.ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2662,
+                      "modified": "2026-11-29"
+                    },
+                    {
+                      "id": "1-8Rp1lqI5N-d-pUJFlRK5XKlb47LLMa9",
+                      "name": "إدارة - محاضرة 8 - عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2253,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1mqcO26Q7Gh7vpscoMV8SdQRJcxWq4D22",
+                  "name": "الأسبوع التاسع",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1LWbCCmM-s3lXhhYF4_84cFNFosH03VRa",
+                      "name": "المحاضرة 9 إدارة د.ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 5427,
+                      "modified": "2026-11-29"
+                    },
+                    {
+                      "id": "18C-S6FBd1-wfqyGHdd8LXlmo5Wp3ri6c",
+                      "name": "المحاضرة 9 إدارة د.ايمن عشوش (نسخة أخرى).pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 3174,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1P24zk42neyqjtEDuBjIPRSTqpX4NWS9J",
+                  "name": "الأسبوع العاشر",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1jETMKM9vyuAKvjrx_1Tnyr0fpHJQ91Ck",
+                      "name": "المحاضرة 10 إدارة د.ايمن عشوش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 5120,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                }
+              ],
+              "files": []
+            },
+            {
+              "id": "1YvDSOt_pVCWT3MqmmQD8T2OH6-7ySxhl",
+              "name": "امتحانات سابقة بابل شيت",
+              "folders": [
+                {
+                  "id": "187T7R3LrgLA2l4v5QHYoWXRQKTOx610Q",
+                  "name": "ميد تيرم",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1mXo5VXk6hSLapLwSSiFaVgWbL28dNARD",
+                      "name": "ميد تيرم ادارة انتظام التيرم الاول 2025.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1229,
+                      "modified": "2025-04-21"
+                    },
+                    {
+                      "id": "1b0Zuk810VlJxWLBMfoxOLdpjSmdBWPz-",
+                      "name": "حلول امتحانات ادارة.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 20480,
+                      "modified": "2025-04-21"
+                    }
+                  ]
+                },
+                {
+                  "id": "19J4c1nCMZNiqmyubqYwoE9I19YiqKNXA",
+                  "name": "فاينال",
+                  "folders": [
+                    {
+                      "id": "15FLjoREw-sfAq9IlF2COa0L5qLI1am84",
+                      "name": "انتظام",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1bTLd4G9QYf31n80hdiRzc1zrFYWby6Wy",
+                          "name": "فاينال ادارة الترم الاول بابل شييت 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 6554,
+                          "modified": "2025-08-26"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1wRngOBiiom6flBtqW6MPwwT73mCzE8KW",
+                      "name": "انتساب",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1R5WQ09ul-0mve1MfOYntZ_oX3vim21Ih",
+                          "name": "فاينال مقدمة في الادارة انتساب 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 6144,
+                          "modified": "2025-06-27"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": []
+                },
+                {
+                  "id": "1V6aNDE-JNvk60EURUu4IBT38rv0L9Nvu",
+                  "name": "أسئلة",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1tXjeqJ4Duuzz0_smmkjMFNa7oU0QMe_5",
+                      "name": "بنك اسئلة هام ومتوقع ادارة 2025 ا. هشام عبدالله.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1126,
+                      "modified": "2025-04-21"
+                    }
+                  ]
+                }
+              ],
+              "files": []
+            }
+          ],
+          "files": [
+            {
+              "id": "1NeWQ6OkTRdQbnizret5dphLTBmj-sLh4",
+              "name": "كتاب مقدمة في الادارة.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 3072,
+              "modified": "2026-11-17"
+            },
+            {
+              "id": "1002xlYO81ZHQlTgP4cP0ZjsnWaG9fXzw",
+              "name": "أسئلة ادارة بابل شييت.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 934,
+              "modified": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "id": "1hIEjGRLo0yKk2Rn64hgqnuVlNUAaDy06",
+          "name": "مبادئ الاقتصاد",
+          "folders": [
+            {
+              "id": "1vzaQ6-yh5jb1NcL8UGev3KYbmzwuaQqS",
+              "name": "المحاضرات",
+              "folders": [
+                {
+                  "id": "1TuCiZmeJ7SlQlYi0XpsTG97bpSsPj942",
+                  "name": "الأسبوع الأول",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1RyvhPlIcTsavXYjRanEc4-JamResIQPZ",
+                      "name": "المحاضرة 1 اقتصاد د.سماح.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1229,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1u2rfUMqEK-XgkKpyU6Fe8PZ6CmkmyS3U",
+                      "name": "الأولى اقتصاد.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 428,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "14sLyPJ6jkv1ciVrQTxoWxi3yTIzyBSTx",
+                  "name": "الأسبوع الثاني",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1NcwCORoXRs0bYCchkPflfw1SfsMqLErM",
+                      "name": "التانيه اقتصاد.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1843,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1BTkaZOyhWe13UkMrq5669PTTKlmb4CC7",
+                  "name": "الأسبوع الثالث",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1G8OYMYXKKep6W67D2rmG0-LaymGqFfQm",
+                      "name": "التالتة اقتصاد.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 921,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1aA4axvpxqBRV3ymHEUqPih_QTjSoz1gk",
+                  "name": "الأسبوع الثامن",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1sfyWNq6GuV_we5Kwit64eCWVqWh6BpSB",
+                      "name": "اقتصاد - محاضرة 8 - سماح المرسي.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1126,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1ctXu1Yss-Kc2gUG4BO7mRegc_VZYGSfj",
+                  "name": "الأسبوع العاشر",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1gCY6-DEtfgiopDnT-6qYIvnJIohxU1OU",
+                      "name": "المحاضرة 10 اقتصاد.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2150,
+                      "modified": "2026-12-01"
+                    }
+                  ]
+                },
+                {
+                  "id": "17-PttOBdEGCm7BQl4ZGNrVNP5QLFKzT5",
+                  "name": "ملازم وملخصات مجانية",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1j3pdwHfvpV1K12fWLjzcEMthfPQXIEUn",
+                      "name": "الفصل الاول اقتصاد فاينال.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2355,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "13qKa_vG6AB-zJTrqirLth9rLmQISCX-G",
+                      "name": "الفصل الثاني اقتصاد فاينال.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2355,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1084gmPXwCCB71Rs2ei_ChCnAfjWTduO4",
+                      "name": "الفصل الثالث اقتصاد فاينال.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2355,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1pOjWbqyY8_NQr6i83tgeIY05jtKJMfR_",
+                      "name": "الفصل الرابع اقتصاد فاينال.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2355,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1xSL5AEZ552IfbwrvqJ1P5TQnjhatqwzn",
+                      "name": "الفصل الخامس اقتصاد فاينال.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2355,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                }
+              ],
+              "files": [
+                {
+                  "id": "1cy7dpV9UeQi62H24aGKusu4NsCpV2zrF",
+                  "name": "أول خمس فصول اقتصاد.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 1229,
+                  "modified": "2026-11-25"
+                }
+              ]
+            },
+            {
+              "id": "1RwvUNZMpLCEx2ArEcqt3v8nOaXB5OOu9",
+              "name": "أسئلة",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1k68nTrJsUeZJlzo8h16QzStq2iRRqDFv",
+                  "name": "نموذج متوقعه اقتصاد حسن اشرف.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 3174,
+                  "modified": "2025-06-24"
+                },
+                {
+                  "id": "1wvLoS4sXJucs36uviCEXlC8-3v9KHSZ1",
+                  "name": "بنك اسئله اقتصاد د حسن اشرف.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 849,
+                  "modified": "2025-06-23"
+                },
+                {
+                  "id": "15kqljglAOXuuRaqIH_De1_CQaG-k8IK0",
+                  "name": "الاقتصاد اسئلة.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 195,
+                  "modified": "2025-06-23"
+                },
+                {
+                  "id": "17F4Nv58uGAEUR8MvP4vCmqN8QdL2T6T6",
+                  "name": "اسئلة على كل فصول الاقتصاد بابل شييت.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 6758,
+                  "modified": "2025-09-12"
+                },
+                {
+                  "id": "1Mzdm7MgJ94p7EYWvBs0NH4tPM6DUiRbZ",
+                  "name": "اسئلة د خديجة الاعسر.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 813,
+                  "modified": "2025-06-24"
+                },
+                {
+                  "id": "1sl9ZKLQF9QQHBafn3_grTgdg5hprKeAF",
+                  "name": "أسئلة بابل شيت اقتصاد.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 129,
+                  "modified": "2025-06-24"
+                }
+              ]
+            },
+            {
+              "id": "10Xen9zQPDlJ6A4UV_JIf3BWfWgERVzrn",
+              "name": "امتحانات سابقة بابل شيت",
+              "folders": [
+                {
+                  "id": "1XALbUxoXmy3L0ZYTva81HVlKjAA86TMd",
+                  "name": "ميد تيرم",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1WlRjspmGRx53A37FdrJBrXxj2pBoNrrI",
+                      "name": "ميد تيرم اقتصاد بابل شييت 2025.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 989,
+                      "modified": "2025-08-25"
+                    }
+                  ]
+                },
+                {
+                  "id": "1sF1w7CRfUhtoDQc2FrmY5NbNlA_QyVO4",
+                  "name": "فاينال",
+                  "folders": [
+                    {
+                      "id": "1ZkT3aW2HlectvmDo7OOQJYsXsyGYrL-9",
+                      "name": "سنوات سابقة",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1dKPPfr5U4jWs42YpWG1lwH83RyHtuRlm",
+                          "name": "امتحان الاقتصاد 2024 كريم احمد بارت 1.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 257,
+                          "modified": "2025-04-21"
+                        },
+                        {
+                          "id": "1DpeJTG1saf6SacZFH49FMeGnBTnI3kMc",
+                          "name": "امتحان الاقتصاد 2022.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 606,
+                          "modified": "2025-04-21"
+                        },
+                        {
+                          "id": "1TYGvPlE6009SED5WaG_Vz8lGW7K0UGMY",
+                          "name": "الاقتصاد السنه السابقه امتحان.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 536,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1V-XB9ixB6KSbVsm229yXA2Kg4NKnoY8P",
+                      "name": "انتظام 2025",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1j0moYbtNsmsMGa3psqTRX6idKPuvNJFO",
+                          "name": "فاينال اقتصاد بابل شييت 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 1434,
+                          "modified": "2025-08-25"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1tr5vMTUfbLNFVfMP8BVqiU0y3A-zDy-J",
+                      "name": "انتساب 2025",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1anIKSMLxw-qv-V40CBgTFRsr6VJwNiTf",
+                          "name": "فاينال مبادئ الاقتصاد انتساب 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 5018,
+                          "modified": "2025-06-27"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": []
+                }
+              ],
+              "files": []
+            }
+          ],
+          "files": [
+            {
+              "id": "1mCdaFPURes4IHvvoo7iYNGisHB3XDlFdh52ibX6qjHc",
+              "name": "كتاب الاقتصاد",
+              "ext": "gdoc",
+              "mime": "application/vnd.google-apps.document",
+              "sizeKB": 1,
+              "modified": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "id": "1PtnpBwrzA5shVxAPY_EDoZu-DkwoMwty",
+          "name": "قضايا مجتمعية",
+          "folders": [],
+          "files": [
+            {
+              "id": "1ql_iurwPiTLGuueiiJGmiUQLtVn2BNbd",
+              "name": "مقرر القضايا المجتمعية.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 4506,
+              "modified": "2026-11-27"
+            },
+            {
+              "id": "1Eqff4uEc-hu8IM6ArT2yFdDzStsghyZx",
+              "name": "قضايا مجتمعية.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 410,
+              "modified": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "id": "1Q-nJr8nBMzjqDy0rk6wjFxFk9R7AV07F",
+          "name": "سيكولوجية الإبداع",
+          "folders": [
+            {
+              "id": "14RXi2xeGaFMdwhbbhucBf-vQOKBPFJSU",
+              "name": "المحاضرات",
+              "folders": [
+                {
+                  "id": "1gwEk0Lp-jlye1GnEidR0z-LfIvd0yJeo",
+                  "name": "الأسبوع الأول",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1CQefgY_0VP5KoWghOaNJLPFg85EAKaTq",
+                      "name": "المحاضرة 1 سيكولوجيه الابداع د.منى درويش.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 656,
+                      "modified": "2026-11-25"
+                    },
+                    {
+                      "id": "163deJG1zIXiwWYgVbcqzH4AqRlLp2p4G",
+                      "name": "الفصل الاول سيكولوجية الابداع.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 4608,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1Fwfrd-Xt_YrcZ_6TtYxAvkGL7WTwB9fB",
+                  "name": "الأسبوع الثاني",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "11dh5haHKJVxHTnyVxde9VSXU5PGIlDBW",
+                      "name": "الفصل الثاني سيكولوجية الابداع.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 4506,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1w5kgYPlECNn_wuuGV09hgtvitjrr5N4n",
+                      "name": "التانيه سيكولوجية.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 356,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1Y4N1_KXjgtZtStQMQhWdQipfBbzPuWF3",
+                  "name": "الأسبوع الثالث",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "13JU_Hz4YZ1rEcO0GhfgmqtZVyDRWpILe",
+                      "name": "التالتة سيكولوجية.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2150,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "113Jdo4mr5lBjy7pYaU8qYx0mgsOD6hXx",
+                  "name": "الأسبوع الرابع",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1w8ozUhmLShrUS3b0mCPSkc4RUTGP6H5Q",
+                      "name": "الرابعة سيكولوجية.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 3174,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                },
+                {
+                  "id": "1afT-b3H-5Vr7cC4tc_v7ujTUA-NTniZu",
+                  "name": "الأسبوع الثامن",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1cqLXfD07voqU7xktBHxr62Jl676say8h",
+                      "name": "سيكولوجية - المحاضرة 8 - أولى.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2560,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1496vhBy_rq37s_tmqFSQIaOHd0ZpvAqg",
+                  "name": "الأسبوع العاشر",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1BVfNnT_V-OFCDplOcSJQAkiNk3uC3yxM",
+                      "name": "المحاضره 10 سيكولوجيه الإبداع.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1434,
+                      "modified": "2026-12-02"
+                    }
+                  ]
+                }
+              ],
+              "files": []
+            },
+            {
+              "id": "18n9Uohv3s5pZK7p-B_FeIObWTFAoy2Zo",
+              "name": "أسئلة",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1FmI_uZpZ6aKKLOMBmtNUF6Nl6BRktoXf",
+                  "name": "امتحانات سيكولوجية اسماء العناني.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 3174,
+                  "modified": "2025-04-21"
+                }
+              ]
+            },
+            {
+              "id": "1_WYuSvP0BzOEoIb0Sq5mmkXvusRPIlvd",
+              "name": "امتحانات سابقة بابل شيت",
+              "folders": [
+                {
+                  "id": "1xAPGAIcQ9yZJ1DrrATMzZBQlRa29nNGf",
+                  "name": "ميد تيرم",
+                  "folders": [
+                    {
+                      "id": "1PSMg1eZ23ulhmoLIWX5RUrGeLtPoCrLs",
+                      "name": "12-11-2023",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1hujDb2YERVnCa-d44xhBKgZIsdAdjAH7",
+                          "name": "حلول إمتحانات ميد ترم سيكولوجية.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 2867,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": [
+                    {
+                      "id": "1u1P4UFnn57BSy63YzSzPBNgW2MnP92Mp",
+                      "name": "ميد تيرم سيكولوجية انتظام بابل 2025.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1638,
+                      "modified": "2025-08-26"
+                    }
+                  ]
+                },
+                {
+                  "id": "1QDDk7EiWLVQ3DjL3IFHeq2EcF2EdAvNa",
+                  "name": "فاينال",
+                  "folders": [
+                    {
+                      "id": "1K8xTeL1r1Vv0mlXVPn0nYyxFpnRHzQqm",
+                      "name": "23-1-2023",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1rVMrX1a6yDfmyIPhxHjC9b5z_4M0_coe",
+                          "name": "امتحان سيكولوجيا ابداع - Cairo University Commerce.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 276,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1wVvJbsAAoAghFUVnxCyFNk8z4B_2xZg9",
+                      "name": "20-1-2025",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1jyy7nfZPPS6NuSKCD6hBtm-X1yTZMrIS",
+                          "name": "فاينال سيكولوجية انتظام بابل 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 2560,
+                          "modified": "2025-08-26"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": []
+                }
+              ],
+              "files": []
+            }
+          ],
+          "files": [
+            {
+              "id": "11tr8M15a4j1K2R8nuf3EG_yUkoOFHtR0",
+              "name": "كتاب سيكولوجية الابداع.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 8294,
+              "modified": "2026-11-17"
+            },
+            {
+              "id": "12WtzDuL50bdlZXuhSS-_tac5BHt837-oXr4HIIQjb_E",
+              "name": "باور بوينت مادة السيكولوجيا بالكامل مع المعجم",
+              "ext": "gdoc",
+              "mime": "application/vnd.google-apps.document",
+              "sizeKB": 1,
+              "modified": "2026-11-29"
+            },
+            {
+              "id": "1GhCiKUhhp2moxrJ2dWcDaPvIl1ETB_bJ",
+              "name": "المعجم - سيكولوجية الابداع - Omaima Saeed.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 593,
+              "modified": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "id": "15iZKy6B209lQfA4IiIvD8AnY99xbUUOl",
+          "name": "سلوك تنظيمي",
+          "folders": [
+            {
+              "id": "1BKvJ_1mTXEwR6bLMwOprNXEuMEsyT4Gb",
+              "name": "محاضرات",
+              "folders": [
+                {
+                  "id": "1nIYbEjNKmqKWHQR4QucGdiviVglFIenZ",
+                  "name": "الأسبوع الأول",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1o7D0pP-LlBq-aYwQMpOcF39j7ddXvMYY",
+                      "name": "المحاضرة 1 سلوك تنظيمي.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 471,
+                      "modified": "2026-11-25"
+                    }
+                  ]
+                },
+                {
+                  "id": "1JC8-pQ11QpZMFZR_BUQhalqLEW4f45u-",
+                  "name": "الأسبوع الثاني",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1i2hFNo2W5IMezywb3s20VKqmauC3YLVR",
+                      "name": "اول فصلين سلوك د.عايدة معوض.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 2867,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1sT93f4Fy4ABPYIWUpHxpFRNydD8CAr3M",
+                      "name": "المحاضرة 2 سلوك عايدة معوض.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 900,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1E4u7SgrS6vWYbsyY9-XeDA876Cy_sasi",
+                  "name": "الأسبوع الثالث",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1B8nYxhiyi8Z0pMonhsvNY7YQeWajOOQ-",
+                      "name": "محاضرة 3 سلوك عايدة.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 747,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1t2lGsx521Kl16GBdp5g__3PZwIyA4yxa",
+                      "name": "المحاضره السلوك التنظيمي.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 850,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1QTqO2DCLOZnyWFkg2lF4A6PQmamBvEgX",
+                  "name": "الأسبوع الرابع",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1wprYgE3E8X0AUB_CbvUMlGjJU4TnSPlX",
+                      "name": "محاضرة 4 سلوك تنظيمي د.عايدة معوض.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 861,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1znS2R3j6JPFpJ_Fx1OxuJS_zcYIjDl1x",
+                      "name": "سلوك تنظيمي محاضرة 4.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1229,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1Ev2IC1lceyCqUBZZr1MRabEuhcEgowkv",
+                  "name": "الأسبوع الخامس",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1HtlpAnv4dbAHWwQX7cD47riwIerxgnUO",
+                      "name": "السلوك تنظيمي المحاضره 5.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1536,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1_UTfn7-Ko-PcNZXX3Y2kam1vPSuUbe3G",
+                  "name": "الأسبوع السادس",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1v8MlKzu3QeNcrRyFA5M0ivYGMMiODaHv",
+                      "name": "المحاضرة 6 سلوك تنظيمي د.عايدة.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1741,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1irGQfCD-tAAqZparOepxUx0LiI8qNL1Y",
+                  "name": "الأسبوع السابع",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1ENUb78gFphf9SBZjiU8rTc4iFHPZtpl9",
+                      "name": "المحاضرة 7 سلوك تنظيمي د.عايدة.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 806,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "125uYCYdpDEuaa618qphfawRrv60_IUhf",
+                  "name": "الأسبوع التاسع",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1u-y2Pmpj3Q1VOFuEFmnSZ73Q9KnhwaRO",
+                      "name": "المحاضرة 9 سلوك عايدة.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 702,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "12XjL2A-HwAJxbw35bfUjjyfXvm7kDYqr",
+                  "name": "الأسبوع العاشر",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1M1sNEo_Tkbyg7W97DJ_klGpxAT45AbFm",
+                      "name": "المحاضرة 10 سلوك تنظيمي.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 688,
+                      "modified": "2026-12-01"
+                    }
+                  ]
+                }
+              ],
+              "files": []
+            },
+            {
+              "id": "1uDh9vSgsOvJfFE1iwg0MmgB4GDcN2kwN",
+              "name": "أسئلة بابل شيت",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1DoyL-54WPiOLpY0RLu8LZcG1uC5XJT0G",
+                  "name": "أهم الاسئله في السلوك التنظيمي - محمود عيد.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 358,
+                  "modified": "2025-06-23"
+                },
+                {
+                  "id": "1WYtrsIso_DARC3laTwNQpSAvAFGhMXa_",
+                  "name": "اسئلة د رباب لميد تيرم السلوك التنظيمي.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 5018,
+                  "modified": "2025-06-24"
+                }
+              ]
+            },
+            {
+              "id": "1dwlGIvkVsea4H0SB11Q8rJ36wMZgfPhw",
+              "name": "امتحانات سابقة بابل",
+              "folders": [
+                {
+                  "id": "17pjqrVj_is0bzLEbqqGiff5Kw3ez-Wcq",
+                  "name": "ميد تيرم",
+                  "folders": [
+                    {
+                      "id": "13Dcx4Dm9WqtJzAWoZSrFI00ipi7Vf3Cc",
+                      "name": "18-11-2024",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1nT_YuQPakQKDDz_TZUTjc6pD9MEGBcyf",
+                          "name": "ميد تيرم سلوك تنظيمي بابل شييت 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 1843,
+                          "modified": "2025-08-25"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1IEkefo3GAIgIISZurdg9CDaBRjeX7ndB",
+                      "name": "14-11-2022",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1MRpTURyHP3jnSFehWesLrsvlSunxsyVH",
+                          "name": "حل امتحان السلوكية ميدترم 2022.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 497,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": []
+                },
+                {
+                  "id": "1AeZavPlO2j4eq2ydS32uhqS7XOxDdx9o",
+                  "name": "فاينال",
+                  "folders": [
+                    {
+                      "id": "1UgI2Rl3eE4uiGLe1aPYurExfpw4OPU7q",
+                      "name": "انتظام 2-1-2024",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1juz8yZDiwLflYOK96s9aR3IvURIa0k91",
+                          "name": "امتحان انتظام سلوك تنظيمي (د ياسر صابر).pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 8294,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1orCfLTW7iKPcLfBatRLj1yiRZojQqJL9",
+                      "name": "انتساب 2-1-2024",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "12fCa1R4rFsRhU5PGcprjV_8a70UkQJl6",
+                          "name": "امتحان انتساب سلوك تنظيمي (د ياسر صابر).pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 8499,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1ouVpSE5asdN3N0Jg2dlnt51F-e6jcQj_",
+                      "name": "29-12-2024",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "158Pk0QQ6QQhtEvb2LEa4GsCDXOlxp3Bi",
+                          "name": "فاينال سلوك تنظيمي بابل شييت 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 5120,
+                          "modified": "2025-08-26"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1DCELsg_jkOMFwE7t3DeKIaiZYFdfFnaC",
+                      "name": "12-11-2023",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "148NrjfA3hU6Fq64iW-AbiF3oKj4-9jxS",
+                          "name": "حل امتحان السلوكية ميدترم 2023.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 855,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1OvLV_p-t8Tw5G-Yrldi6NTQKHFkyrFXr",
+                      "name": "4-1-2023",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1kzz-Etu9j-ZCE067YDDQQhQYENY7oISc",
+                          "name": "امتحان سلوك تنظيمي السنة اللي فاتت.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 349,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": []
+                }
+              ],
+              "files": []
+            }
+          ],
+          "files": [
+            {
+              "id": "1oIYnhGnijYKybrtkTt6mdqZ3zVtFX5R4",
+              "name": "كتاب السلوك التنظيمي 2025 الجديد - Nefissa Bashry.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 14848,
+              "modified": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "id": "17dLNRBTcc2bICosOLMtARIo3Dy5KLmf2",
+          "name": "امتحانات سابقة (مجمّعة)",
+          "folders": [
+            {
+              "id": "1TbJ8Tvml8b_ufM1a5NCFAqlW21GGK2Nq",
+              "name": "ميد ترم",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1fI8xPhMHdCRhHPB2Rx96lBzEVOSHLrwm",
+                  "name": "امتحانات الميد ترم 2026.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 509,
+                  "modified": "2026-11-30"
+                }
+              ]
+            },
+            {
+              "id": "1H0o2QTyBuFlREGjTIMmik38D_7WK_aIv",
+              "name": "فاينال (كل المواد)",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1_gU6cb-pi_R6MD9_O1dcAqwXe5UX3oWp",
+                  "name": "محاسبة 2025 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 6042,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1QTedzwCJNGLi3v9q-EQMR43Ayj7UgVDW",
+                  "name": "محاسبة 2026 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 8192,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1VKvmSfjeZEXzaIPJNaOOZ3Tl9QkGytMN",
+                  "name": "محاسبة 2023-2024 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 7373,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1XpddMJ19GJiV-LU6rnvhG5IQ7g_wTQ_N",
+                  "name": "سيكولوجية 2026 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 9318,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1tHXij_dFjcF0-Zz1ap34Mdo8cYbytYrp",
+                  "name": "سيكولوجية 2025 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 4096,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1K7xMU0G5tW0mXehsSyF21a9P414L3R6b",
+                  "name": "سيكولوجية 2023-2024 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 554,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1RYcv3gXBEaA0BVQl_NUzSoaxo1oof4mp",
+                  "name": "سلوك 2026 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 4301,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1t2OpwAkLuvLsA-dCWJiX_foBJXvV5KOo",
+                  "name": "سلوك 2025 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 5018,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1AjhS0fzeblfI522DvKKmsSwwW5W3IUzB",
+                  "name": "سلوك 2023-2024 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 5120,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "12shiZiITNxLh3w40EGhbR4own1O-gVIb",
+                  "name": "اقتصاد 2026 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 4403,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1clTxFKQwE9HNrDPbUkmXVc3Jf0IMX_0f",
+                  "name": "اقتصاد 2025 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 3482,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1MvA8lp0qc4fIetyWzyhCycEWcDlvbz14",
+                  "name": "اقتصاد 2023-2024 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 4198,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1FLa90asbfxRmpxTPW2fqnIp1MJGZQeai",
+                  "name": "ادارة 2026 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 6861,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "1tzbBUshf-ric4Xr1yE8q2idMJD9PI46r",
+                  "name": "ادارة 2025 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 5939,
+                  "modified": "2026-11-30"
+                },
+                {
+                  "id": "10vNYlF1ptgRCjSNcblLsL9QmhNNpFyI-",
+                  "name": "ادارة 2023-2024 انتظام.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 597,
+                  "modified": "2026-11-30"
+                }
+              ]
+            }
+          ],
+          "files": []
+        },
+        {
+          "id": "1eUVfASjQKBa2JfriEp5x_r0xtl1jBNre",
+          "name": "أساسيات المحاسبة المالية",
+          "folders": [
+            {
+              "id": "1KGCKHljdb5f90MVfMmeKv5eTXLFUsOv3",
+              "name": "محاضرات",
+              "folders": [
+                {
+                  "id": "1R_2tDYYkDi2UrKOqZfnZKhMFPx8UfPHC",
+                  "name": "المحاضرة الأولى",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1XcaVTT4O8y9wD67CoxZr1FLCM9ht8Zl-",
+                      "name": "المحاضرة الأولي محاسبه د.احمد الصباغ.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1638,
+                      "modified": "2026-11-25"
+                    },
+                    {
+                      "id": "1B7-sMCFQjLNBbiV_7s3vraU6gAuv8uON",
+                      "name": "المحاضرة الاولى محاسبة مالية _ د. احمد الصباغ.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1946,
+                      "modified": "2026-11-25"
+                    },
+                    {
+                      "id": "1gTO0n02kmRxsdgPpDZPg7PcEafIZSaIc",
+                      "name": "المحاضرة الاولى محاسبة د.هالة.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 12493,
+                      "modified": "2026-10-05"
+                    },
+                    {
+                      "id": "1dUvqUm9JGT3PzT8GyOmH2xzEkl4s_yd-",
+                      "name": "المحاضرة الاولى المحاسبة د. خالد عبد المنعم.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 4403,
+                      "modified": "2026-10-05"
+                    },
+                    {
+                      "id": "1Zs_x50kld5C6DYcRRLHVusNTdbPMw92C",
+                      "name": "السكشن الاول محاسبه محمد صلاح.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1229,
+                      "modified": "2026-11-25"
+                    }
+                  ]
+                },
+                {
+                  "id": "1zlvdKhHCdKniWnL7sJnwbyCl6A2drX05",
+                  "name": "المحاضرة الثانية",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1XmPrPS0Dt_sVnL6axZV0oB6XtwTI-RQc",
+                      "name": "محاضرة 2 محاسبه احمد الصباغ.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1024,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1c8D80jXApFj5BvmhxwUONjWg51VLDw2l",
+                      "name": "بريزنتيشن الفصل الثاني محاسبة مالية.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 13517,
+                      "modified": "2026-10-05"
+                    },
+                    {
+                      "id": "1Kt_pZ2uOFklMEqBcr6E1siCFyyfnu8hA",
+                      "name": "المحاضرة التانية محاسبة د. خالد.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 14848,
+                      "modified": "2026-10-05"
+                    },
+                    {
+                      "id": "1DBRBhdcmXXC01N0qiz42CldKRw0181XJ",
+                      "name": "الفصل الثاني محاسبة مالية.png",
+                      "ext": "png",
+                      "mime": "image/png",
+                      "sizeKB": 5837,
+                      "modified": "2026-10-05"
+                    }
+                  ]
+                },
+                {
+                  "id": "16bFHJCpKgTG9yiizMe5uOd-2FQLWY4Ku",
+                  "name": "المحاضرة الثالثة",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1_n2T0F3-wetLZ5mq3ztfBGDZXaMl0Y32",
+                      "name": "المحاضرة الثالثة محاسبة د.احمد الصباغ.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 3891,
+                      "modified": "2026-11-17"
+                    }
+                  ]
+                },
+                {
+                  "id": "1yPt_Vm_fI4oEtoCQbiSnKFMXXDC1IfuA",
+                  "name": "الأسبوع الثامن",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1ycABhEoj3-5Uexv6OIszU3esvtB1rZaa",
+                      "name": "محاسبة - محاضرة 8 - خالد عبد المنعم.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 20378,
+                      "modified": "2026-11-27"
+                    },
+                    {
+                      "id": "1KUqH_dc3eqLwV3d3D_GrtYaZL9uwFQcn",
+                      "name": "المحاضرة التامنة محاسبة د. هالة.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 4813,
+                      "modified": "2026-11-29"
+                    },
+                    {
+                      "id": "1sC1yo6hReGXL21ZFKzoipJu9M3oD1Kch",
+                      "name": "المحاضرة 8 محاسبه د.هالة.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1229,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                },
+                {
+                  "id": "1nxkkmE4CRsqGNBdD-Ln5GVG2OQKYtxk_",
+                  "name": "الأسبوع التاسع",
+                  "folders": [],
+                  "files": [
+                    {
+                      "id": "1P9tmQt2zKh9KvYf4ke3jLAQOzeJvE7uW",
+                      "name": "المحاضرة التاسعة محاسبة د. أحمد أبو طالب.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1126,
+                      "modified": "2026-11-29"
+                    },
+                    {
+                      "id": "1bhJtCGNoNZ3MvhCCAZFjkV1trhHJfZKt",
+                      "name": "المحاضرة 9 محاسبه د.احمد ابو طالب.pdf",
+                      "ext": "pdf",
+                      "mime": "application/pdf",
+                      "sizeKB": 1638,
+                      "modified": "2026-11-27"
+                    }
+                  ]
+                }
+              ],
+              "files": []
+            },
+            {
+              "id": "1fbKo0ZVa75xUz3TB4FpFDynf4VPucr3K",
+              "name": "امتحانات سابقة محاسبة مالية",
+              "folders": [
+                {
+                  "id": "11xcPFYlsCm3dYV1ssb3OGSmwGRedF_2A",
+                  "name": "ميد تيرم",
+                  "folders": [
+                    {
+                      "id": "1LXPvM32i2Ugzs_vl9Le_MebSsFdr71EC",
+                      "name": "2025",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1qc_Du5enLwFhppfMwP5yRxeJ4QLZ4YRa",
+                          "name": "حل امتحان الميد تيرم محاسبة 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 2662,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1xBCH8PpDWmz5Gsb4XIVY3SVdnxT2gRTb",
+                      "name": "2024",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1jg4zbJn-vHioxQCSBqDJUDGLuUVzA7u3",
+                          "name": "حل امتحانات سابقة محاسبة مالية.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 9728,
+                          "modified": "2025-04-21"
+                        },
+                        {
+                          "id": "1FSgnbHXHqlQvSc7_YSXGlMmBCrj7h4UO",
+                          "name": "امتحان ميدتيرم محاسبة مالية 2023.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 2765,
+                          "modified": "2025-06-23"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "11ZyT-MImbPEPXujBarZUM3PYoIH_vyvJ",
+                      "name": "2022 - 2023 - 2024",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1h2dqI2z40GErIK3BxMt5nS-lOpcd4JwA",
+                          "name": "حلول امتحانات محاسبة مالية د. خالد الغرباوي.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 9421,
+                          "modified": "2025-06-23"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": []
+                },
+                {
+                  "id": "1XNZ9IwrdgBchjSrYJfJ66g8puwUL7HBx",
+                  "name": "فاينال",
+                  "folders": [
+                    {
+                      "id": "14Cow4urFNfJBBpXcHDFtkeRu5fOEfx3Y",
+                      "name": "انتظام 2025",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1atf5g7zu6cbFGJUJGsGV2iYvDj0RBOkl",
+                          "name": "فاينال انتظام محاسبة مالية 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 1946,
+                          "modified": "2025-08-26"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1R0zXHmnnJqen-ghfdifozQ4Y6kppKF6I",
+                      "name": "انتساب 2025",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1Q5psSchFUnGm9F6Y0IlFtqzWHCTPpPHe",
+                          "name": "فاينال اساسيات المحاسبة المالية انتساب 2025.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 6861,
+                          "modified": "2025-06-27"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1GuPKTFXt8nxeIm1hgF0jbp9JnsAM7A-h",
+                      "name": "2024",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1q0SmeycudK2xaJrpoHw7OLBuAob98WGl",
+                          "name": "امتحانات محاسبة مالية + نموذج متوقع 2023-2024 نهائي.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 721,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1lvLUmKfNMMYboHSyL7u6rp5NOFL5i4jD",
+                      "name": "2023",
+                      "folders": [],
+                      "files": [
+                        {
+                          "id": "1S9-_W4QRAAK7dsC1EbeI8UnJqE2OcQU2",
+                          "name": "امتحان السنه السابقه محاسبه.pdf",
+                          "ext": "pdf",
+                          "mime": "application/pdf",
+                          "sizeKB": 706,
+                          "modified": "2025-04-21"
+                        }
+                      ]
+                    }
+                  ],
+                  "files": []
+                }
+              ],
+              "files": []
+            }
+          ],
+          "files": [
+            {
+              "id": "1qwBQmAUlCm6hpiH03Xon2Y5dzmm207YQYuEO5zuN6q8",
+              "name": "كتاب المحاسبة المالية",
+              "ext": "gdoc",
+              "mime": "application/vnd.google-apps.document",
+              "sizeKB": 1,
+              "modified": "2026-11-29"
+            }
+          ]
+        }
+      ],
+      "files": []
+    },
+    {
+      "id": "17C8rTWi_8WcTwEYDXaowgnB_-Nl2YzK5",
+      "name": "المواد الإضافية",
+      "folders": [
+        {
+          "id": "1-I0SktQrlvNmntk519sRUbHuDGnIAG1X",
+          "name": "مهارات العرض والتقديم",
+          "folders": [
+            {
+              "id": "1laVLc24G0QiP5VN1RxPejboQlSpxPxi9",
+              "name": "امتحان 4-2-2023",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1H3HIHM-bZY6wRWkdQRSAINbKcZv3-GEf",
+                  "name": "صفحة الامتحان 1.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 451,
+                  "modified": "2025-01-30"
+                },
+                {
+                  "id": "1aMBeWuHnnGy3MqqFGrTT1DJlnvRzM0Da",
+                  "name": "صفحة الامتحان 2.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 567,
+                  "modified": "2025-01-30"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "1k7BDX-IUI-XDD1pjwDUOyQ3gIL8Ql4rd",
+              "name": "مهارات عرض 2024.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 246,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1fIZWN1K-RPoxHMxmfoF60HYeFLOi_xGW",
+              "name": "مهارات عرض 2024 (نسخة كاملة).pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 2048,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "122e2VRO57xjIxkVaUF0dLZRSoQWn7cww",
+              "name": "مهارات عرض 2023.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 363,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1PCLe2CpE5raT_eRMqCsHRav2hie35SL_",
+              "name": "امتحان مهارات عرض سابق.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 149,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1kcpch7xwjx88YzePIRXxVcXR8tLc0YsZ",
+              "name": "آخر امتحان مهارات عرض 2024 - Romisaa.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 1024,
+              "modified": "2025-07-30"
+            }
+          ]
+        },
+        {
+          "id": "1bGurA34H80Yaln3Zx0tiQL1b6LtR7ztb",
+          "name": "مقابلات شخصية",
+          "folders": [
+            {
+              "id": "1izlkavCfIgAtycIqKeZwMUQxu19_-9td",
+              "name": "امتحان سابق",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1DXpWuNb7Nvu-loIyEz2OTl702HllAwHG",
+                  "name": "صفحة الامتحان 1.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 426,
+                  "modified": "2025-01-30"
+                },
+                {
+                  "id": "1B0bzSfbnFyOxHKc7dDaYqNEKxq5lL0iU",
+                  "name": "صفحة الامتحان 2.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 475,
+                  "modified": "2025-01-30"
+                }
+              ]
+            },
+            {
+              "id": "138r-oZ9ZbnKEhc9h2y_UnDmyE8TBz0rR",
+              "name": "امتحان 30-1-2025",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1QOODpSQpWtzpl-uDBhgDbLUu0faMbazd",
+                  "name": "IMG-20250130-WA0028.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 62,
+                  "modified": "2025-01-30"
+                },
+                {
+                  "id": "1oOTVxTQchHDR4dpr7XBoMsnb2wDUzXjM",
+                  "name": "IMG-20250130-WA0027.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 109,
+                  "modified": "2025-01-30"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "10P3NnYzAjOqN2yflpwh2CIty7zkLAQaG",
+              "name": "نموذج متوقع مقابلات شخصية.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 2560,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1lvq_FP-dh7ndNtE7hICY-Y6cPRzO_z0d",
+              "name": "مقابلات شخصية 2024.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 206,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1LJb9bqMJ8DeC2e34Jsz-deZIKYvYHrNf",
+              "name": "سنين سابقه مادة مقابلات شخصية.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 685,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1Tmh4q3xwjmuQDsy0gc-sPNLSoMH6TPP1",
+              "name": "امتحان سابق مقابلات شخصية (M.Medhat).pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 1126,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1a5gXbMrU8oLaK1Iq67EPSpm0ySSaOwuT",
+              "name": "امتحان المقابلات الشخصية بالنص د. كريم ابو زيد.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 566,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1frjA_jDaMP4jnw6RhEjXl2pUefjXKVa5",
+              "name": "امتحان المقابلات الشخصية 2025.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 496,
+              "modified": "2025-06-24"
+            }
+          ]
+        },
+        {
+          "id": "19anGuN25z9kldR24IPIQEX-EUwCEtrTe",
+          "name": "قضايا مجتمعية",
+          "folders": [
+            {
+              "id": "1HszoqlIYamaOqd0ujdrh7PObPtNVAyiK",
+              "name": "امتحان 22-1-2025",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1KTTHxY9JqSH388EtNNNda2So1yRG2j0u",
+                  "name": "صورة الامتحان.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 1331,
+                  "modified": "2025-01-30"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "13s4oLGB2PESwZLmYSjRZMwBh0Iu0lTD3",
+              "name": "أسئلة مادة القضايا المجتمعية.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 3584,
+              "modified": "2025-01-23"
+            }
+          ]
+        },
+        {
+          "id": "1GBKSYd0mJsiq1aPe4DE8I2Gn6iKSn89O",
+          "name": "رياضة",
+          "folders": [
+            {
+              "id": "1q2q9ObtbfLPgiMDPdvO0OTWKAbNTAslV",
+              "name": "امتحان 2025",
+              "folders": [],
+              "files": [
+                {
+                  "id": "16HVSaSjJliE-o0bzA_0qTKfBH6I6z8kC",
+                  "name": "صفحة الامتحان 1.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 565,
+                  "modified": "2025-01-31"
+                },
+                {
+                  "id": "1WEUX49nEB7IrYt2gzPOJLGetMleA739H",
+                  "name": "صفحة الامتحان 2.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 679,
+                  "modified": "2025-01-31"
+                }
+              ]
+            },
+            {
+              "id": "1V7vvFPa5Cxw8Bp9k4Ymga9OPMb_EqzaU",
+              "name": "امتحان 2021",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1e9a3imA4x-wUzWNm5L6INb2P_uCoyBPy",
+                  "name": "امتحان رياضة سابق.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 238,
+                  "modified": "2025-07-30"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "1GkOhk3oBSI_RWRtkkR3jOo6vj_HLUjQr",
+              "name": "امتحان رياضة اضافي.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 861,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1K8GyyulkzKQrTIeJ6JpIKElYou0lLPR-",
+              "name": "مبادئ الرياضة امتحان سابق.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 115,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1idckGgNQYbYPBNao-KjT_CgT3rjBIB53",
+              "name": "رياضة إضافية 2024.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 202,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1kPniQ4U-NkXB4Cn4NgjI1us6TZPiFZ9A",
+              "name": "امتحانات رياضة.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 279,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1JOYmgV_-ONqjFl9np9elxzpN3jhH2bkI",
+              "name": "امتحان مبادئ الرياضة 2025.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 324,
+              "modified": "2025-06-24"
+            },
+            {
+              "id": "12_xzJu-8e-L3z26vbFWT1ZqQuPyd4rI7",
+              "name": "امتحان سابق مبادئ الرياضة (M.Medhat).pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 1024,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1RMy2RFrnLuY9RPJl1TFHG_sBaygz4iNQ",
+              "name": "امتحان رياضه سابق.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 238,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1UEc9hI9QPWBdwdysssxwEcMc2vXORUcc",
+              "name": "امتحان رياضة سابق (1).pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 779,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1Gjahy6ZbzJ51bDb5nbtIZZ4yFrBrw4us",
+              "name": "آخر امتحان رياضة 2024 - Romisaa.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 570,
+              "modified": "2025-07-30"
+            }
+          ]
+        },
+        {
+          "id": "1oxBZP66pXgOLGIMMOk3jGVUZMD2Stx1M",
+          "name": "انجليزي 2",
+          "folders": [
+            {
+              "id": "15XfTkXzc7_SjYio39QvUCi26QTreQPxL",
+              "name": "نماذج متوقعة ومهمة",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1yqKNjJBDZCgKkDdKIJpJvHHEhS9nP7Oc",
+                  "name": "English 2 - Insurance - Dr. Mahmoud Samy.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 453,
+                  "modified": "2025-02-02"
+                },
+                {
+                  "id": "1xbRdBwN58ghqIG37v1KUoePlzhczab8b",
+                  "name": "DOC-20230128-WA0006.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 880,
+                  "modified": "2025-02-02"
+                },
+                {
+                  "id": "1NEOE772HAtUhfNRnfrUJmbZ3-aqc-uf-",
+                  "name": "حلول امتحانات انجليزي 2.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 3277,
+                  "modified": "2025-02-02"
+                },
+                {
+                  "id": "1USrNiTu8jBU6SBATNt3_-_Jj5Bv1d478",
+                  "name": "انجليزي 2.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 945,
+                  "modified": "2025-02-02"
+                },
+                {
+                  "id": "1fM8-JsKqHRGoUIm8P8CFhVkNtl8tEr6g",
+                  "name": "امتحان سابق انجليزي 2.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 512,
+                  "modified": "2025-02-02"
+                },
+                {
+                  "id": "1fJWuZcGMQaE__WzorA1km0S3DQhunrR6",
+                  "name": "النموذج المتوقع إنجليزي 2.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 641,
+                  "modified": "2025-02-02"
+                },
+                {
+                  "id": "1CZC2QPz-0w-7v0gVc3OXgOlnTaM703Pm",
+                  "name": "المتوقع انجليزي 2.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 3482,
+                  "modified": "2025-02-02"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "1sqYmDelvjHEfD3hrTkaUx6VPOMIszvup",
+              "name": "حلول امتحانات انجليزي 2.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 3277,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "10p3rvR492CkQvhzU2ix3LaNUqRaAu4ms",
+              "name": "انجليزي 2 2024.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 362,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1Z2CdukvPk7BfMmvUZkbrSrip_WQHiK50",
+              "name": "امتحان سابق انجليزي 2.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 512,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "16l-uC632yb6gnc2nE__RZjin8Yrqd6p1",
+              "name": "امتحان سابق انجلش 2.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 343,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1QMbecR0jFWOJuWiLJyL1u-S9fxuNBdP0",
+              "name": "امتحان انجليزي 2 - 2024.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 584,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "15hzP3ftSGolYeeqvaZxTbP_uVZXLLnS0",
+              "name": "آخر امتحان إنجلش 2 - Romisaa.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 972,
+              "modified": "2025-07-30"
+            }
+          ]
+        },
+        {
+          "id": "1dPRtfnG_aXhn5Vv_rKKF3RkQn5Wj3595",
+          "name": "انجليزي 1",
+          "folders": [
+            {
+              "id": "16t24hPC9SifNRwBX-CqErJaqeIs2JKQI",
+              "name": "امتحانات سابقة أخرى",
+              "folders": [],
+              "files": [
+                {
+                  "id": "19e-M9ZjyPJ1TY8KiHbwBDrTcOCIq83pA",
+                  "name": "امتحانات سنين سابقه انجليزي 1.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 785,
+                  "modified": "2025-01-30"
+                },
+                {
+                  "id": "1dqjqsoBGYmzku0tm6Ka3_S3mesnmSK9b",
+                  "name": "امتحانات انجليزي 1.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 3379,
+                  "modified": "2025-06-24"
+                }
+              ]
+            },
+            {
+              "id": "1ztjpSC7B8G7TSZsckIgh_kakf_G00Vlp",
+              "name": "امتحان 30-1-2025",
+              "folders": [],
+              "files": [
+                {
+                  "id": "15X8QlOvATXIQvBONgf6XQIbnQngqRg8D",
+                  "name": "IMG-20250130-WA0075.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 646,
+                  "modified": "2025-01-30"
+                },
+                {
+                  "id": "1iRnWCJFKAkdZdt_jMIJ2eKnpwXvab848",
+                  "name": "IMG-20250130-WA0073.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 716,
+                  "modified": "2025-01-30"
+                }
+              ]
+            },
+            {
+              "id": "1q3sDovurC3GlsdF6TOwUgfMhqzkBo2n5",
+              "name": "امتحان 21-7-2022",
+              "folders": [],
+              "files": [
+                {
+                  "id": "176KkfvG6_KjpJmOpAgIV3cIcdwbl-c_r",
+                  "name": "انجليزي 1.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 3789,
+                  "modified": "2025-01-30"
+                }
+              ]
+            },
+            {
+              "id": "1jvDrgz0BhYLha6n374cxlksO2xWZJQk5",
+              "name": "امتحان 9-5-2021",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1qnDvd0k7sEc-EAppeF4FjV7lTbBetAV-",
+                  "name": "امتحانات انجليزي 1.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 3379,
+                  "modified": "2025-01-30"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "1W4Vozg269uoHnA_COtqJjZA1Vq5H6UY4",
+              "name": "حلول امتحانات انجليزي 1.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 1434,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1ha0ZcmYGwbJpuFKYgxUqKs9fVjsgN-5G",
+              "name": "حل امتحان انجليزي 1.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 2662,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "14hg43mgGxzEC001uFNp62oxsMMktvEFC",
+              "name": "انجليزي 1 2024.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 423,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1E6rzSK7WPzF5gGHTGyPyGoVdvrrXwgZW",
+              "name": "امتحانات سنين سابقه انجليزي 1.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 785,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1s9kmOZsVfmLzS3KsL2gjuIiPuVvxCG_Q",
+              "name": "امتحانات انجليزي 1.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 3379,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1y0A7oTsUMtoqQ6j7uDZK-rdbLCfrS7n9",
+              "name": "امتحان سابق انجليزي 1 (M.Medhat - 1).pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 399,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1B21sL6gBgZAnL_WEuxwNtr8JaKAfkuSW",
+              "name": "امتحان سابق انجليزي 1 (M.Medhat - 2).pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 2662,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "11WQrqG8utvXZvKyEknVy-iZA9MPUQ3wR",
+              "name": "امتحان انجليزي 1 بالنص كريم ابو زيد.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 1946,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1Bap9WzdkZLz1wonX-1-pYL3qogZlpIKe",
+              "name": "امتحان انجليزي 1 - 2025.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 536,
+              "modified": "2025-06-24"
+            }
+          ]
+        },
+        {
+          "id": "1yWZOVmMdTROf3V0Tl7DbK6OYNpR89-yG",
+          "name": "الملف المهني",
+          "folders": [
+            {
+              "id": "1sPuRjSKE5ZC7BOsXDf7Kz9PR-l2HKuhy",
+              "name": "امتحان 2020",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1_7GlOJI5f-BlxNu09eHjVPQxRPrkAaOp",
+                  "name": "امتحان سابق ملف مهني.pdf",
+                  "ext": "pdf",
+                  "mime": "application/pdf",
+                  "sizeKB": 167,
+                  "modified": "2025-07-30"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "1Ax4_OpE5YTLnZaygXQ8Dmjdp6OP3s7ix",
+              "name": "ملف مهني نموذج متوقع.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 1638,
+              "modified": "2025-01-30"
+            },
+            {
+              "id": "1vHcrxg3sT2J7C89kH-Z9Lvrcym45fWEM",
+              "name": "ملف مهني 2025.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 302,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1k5U_SoyzAeeySDefFQp1cCqzKc4uN9Fc",
+              "name": "ملف مهني 2024.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 189,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1Cwj6j5mxkUO8cJFw-hR7EvimAaQ3BtAD",
+              "name": "ملف مهني 2024 (نسخة أخرى).pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 1741,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1vo85AY8mhVvdXwxhKP_gtMmH9U38ucTK",
+              "name": "ملف مهني 2023.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 225,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1NFxRlkTqmSXf0f0wDUsLj_pVdbJTvdGA",
+              "name": "امتحان ملف مهني سابق.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 167,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1-k3vPGZXmO2OXHCe8DDF053FjPV65Ywe",
+              "name": "امتحان سابق ملف مهني.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 167,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1aOk9QcHEw9R5kF4DRdZ-ua5Dip3O9dO4",
+              "name": "آخر امتحان ملف مهني - Romisaa.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 530,
+              "modified": "2025-07-30"
+            }
+          ]
+        },
+        {
+          "id": "1vvjGXQc2m3HBnH5itt9jrrsvjc1VBRX0",
+          "name": "إدارة الذات",
+          "folders": [
+            {
+              "id": "1Jq5R-JtGcH8Zam1yrWlZ2a5j7LA_j2WH",
+              "name": "امتحان 1-2-2023",
+              "folders": [],
+              "files": [
+                {
+                  "id": "1b6yNdO0WfWm8jTi-eFdp2Mc4cqGSin2v",
+                  "name": "صفحة الامتحان 1.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 434,
+                  "modified": "2025-01-30"
+                },
+                {
+                  "id": "1PKVUNoxocdWK6L3LogzD-XsF2FyYUDPJ",
+                  "name": "صفحة الامتحان 2.jpg",
+                  "ext": "jpg",
+                  "mime": "image/jpeg",
+                  "sizeKB": 358,
+                  "modified": "2025-01-30"
+                }
+              ]
+            }
+          ],
+          "files": [
+            {
+              "id": "1nc3D3uFc2wejkoNSpuITF8AdUakNijL-",
+              "name": "امتحان سابق إدارة ذات (M.Medhat).pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 1536,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "1aeJ27lXMaAOzBpC9OHsGykTFAFGOu1OQ",
+              "name": "امتحان اداره ذات سابق.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 232,
+              "modified": "2025-07-30"
+            },
+            {
+              "id": "15ujJDcEVNXlyUB_f3si4WJ7GAQe14GHy",
+              "name": "ادارة ذات 2024.pdf",
+              "ext": "pdf",
+              "mime": "application/pdf",
+              "sizeKB": 338,
+              "modified": "2025-07-30"
+            }
+          ]
+        }
+      ],
+      "files": []
+    }
+  ]
+}
